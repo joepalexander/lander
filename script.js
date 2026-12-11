@@ -932,6 +932,54 @@ function setupTimeline() {
   update();
 }
 
+function setupSoup() {
+  const spacer = document.querySelector(".soup-spacer");
+  const soup = document.querySelector(".soup");
+  const image = soup?.querySelector("img");
+  if (!spacer || !image) {
+    return;
+  }
+  // The animation is 700 KB and most visitors never get this far, so it replaces the still only near the bottom.
+  if (!prefersReducedMotion) {
+    new IntersectionObserver(([entry], observer) => {
+      if (entry.isIntersecting) {
+        image.src = "assets/good-soup.webp";
+        observer.disconnect();
+      }
+    }, { rootMargin: "800px 0px" }).observe(spacer);
+  }
+  // Reveal runs once the spacer fills the screen and finishes just short of the bottom,
+  // so a phone's overscroll bounce is not needed to see it all.
+  let queued = false;
+  const update = () => {
+    queued = false;
+    const passed = window.innerHeight - spacer.getBoundingClientRect().top;
+    const start = window.innerHeight;
+    const end = spacer.offsetHeight - window.innerHeight * 0.1;
+    const progress = Math.min(1, Math.max(0, (passed - start) / (end - start)));
+    soup.style.setProperty("--reveal", (1 - Math.pow(1 - progress, 3)).toFixed(3));
+  };
+  const onScroll = () => {
+    if (!queued) {
+      queued = true;
+      requestAnimationFrame(update);
+    }
+  };
+
+  new IntersectionObserver(([entry]) => {
+    soup.classList.toggle("is-visible", entry.isIntersecting);
+    if (entry.isIntersecting) {
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", onScroll);
+      update();
+    } else {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    }
+  }).observe(spacer);
+}
+
+
 async function loadProfile() {
   /** @type {ProfileData} */
   const response = await fetch("./data.json").then((data) => data.json());
@@ -1029,6 +1077,7 @@ async function loadProfile() {
 
   renderFooter(response.person, personalEmail, externalLinks);
   setupTimeline();
+  setupSoup();
 }
 
 const LINK_LABELS = { github: "GitHub", linkedin: "LinkedIn" };

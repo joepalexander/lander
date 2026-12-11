@@ -550,6 +550,16 @@ a.detail-value:hover {
   .timeline-fill { display: none; }
 }
 
+main,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+main {
+  background: var(--paper);
+}
+
 .site-footer {
   background: var(--ink);
   color: #ffffff;
@@ -671,4 +681,45 @@ a.detail-value:hover {
   .footer-meta { flex-direction: column; margin-top: 3.5rem; }
   .footer-top { margin-left: 0; }
   .hero-hint { bottom: 1.25rem; }
+}
+
+/* Fixed behind the page. Only the spacer's lower part is transparent, so the soup shows nowhere else. */
+.soup {
+  --reveal: 0;
+  align-items: center;
+  background: #000000;
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  position: fixed;
+  visibility: hidden;
+  z-index: 0;
+}
+
+.soup.is-visible {
+  visibility: visible;
+}
+
+.soup img {
+  display: block;
+  filter: blur(calc((1 - var(--reveal)) * 12px));
+  height: auto;
+  max-width: min(540px, calc(100% - 2rem));
+  opacity: var(--reveal);
+  transform: translateY(calc((1 - var(--reveal)) * 32px)) scale(calc(0.9 + var(--reveal) * 0.1));
+  width: 100%;
+}
+
+.soup-spacer {
+  background: linear-gradient(var(--ink), transparent 45vh);
+  height: 185vh;
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .soup img {
+    filter: none;
+    transform: none;
+  }
 }
