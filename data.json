@@ -16,11 +16,6 @@
         "value": "joe@josephpaulalexander.com"
       },
       {
-        "type": "email",
-        "subtype": "work",
-        "value": "j.alexander@ssyglobal.com"
-      },
-      {
         "type": "github",
         "value": "https://github.com/joepalexander"
       },
@@ -121,22 +116,6 @@
       "category": "ai"
     },
     {
-      "name": "LangGraph",
-      "category": "ai"
-    },
-    {
-      "name": "Chainlit",
-      "category": "ai"
-    },
-    {
-      "name": "Model Context Protocol (MCP)",
-      "category": "ai"
-    },
-    {
-      "name": "Azure Document Intelligence",
-      "category": "ai"
-    },
-    {
       "name": "Microsoft Azure",
       "category": "cloud"
     },
@@ -180,16 +159,14 @@
       "end_date": null,
       "current": true,
       "highlights": [
-        "Own the architecture, engineering and delivery of SSY’s next-generation Offshore broking platform, replacing legacy systems and fragmented workflows used across four offices.",
-        "Lead development of a single broker platform spanning vessel intelligence, fixtures, requirements, positions and live AIS data across a fleet dataset of approximately 20,000 vessels.",
-        "Build a service that uses AI to pull the details out of broker emails and store them as data.",
-        "Build an analytics assistant that answers questions about our maritime data in plain English, with read-only access to it.",
-        "Help shape the shared AI infrastructure behind the team's internal tools.",
+        "Own the architecture, engineering and delivery of SSY’s next-generation Offshore broking platform, replacing legacy systems and fragmented workflows.",
+        "Lead development of a single broker platform spanning vessel intelligence, fixtures, requirements, positions and live AIS data.",
+        "Build AI-assisted tools for broker workflows.",
         "Own the full technical stack, including frontend, backend services, APIs, database design, cloud infrastructure, CI/CD, production support and technical architecture.",
         "Set product roadmap and delivery priorities directly with brokers and senior stakeholders, translating commercial workflows into software that can be released and improved rapidly.",
         "Lead a distributed team of developers, with responsibility for hiring, mentoring, code quality, delivery standards and performance management.",
-        "Replace spreadsheet-driven and manual broker workflows with shared, live systems that improve data visibility, reduce duplicate entry and give teams a consistent view of fixtures, vessel availability and market activity.",
-        "Design systems around direct broker feedback, consolidating previously disconnected workflows and reducing reliance on ageing software first introduced in 2015."
+        "Replace manual workflows with shared, live systems that improve data visibility, reduce duplicate entry and give teams a consistent view of fixtures, vessel availability and market activity.",
+        "Design systems around direct broker feedback, bringing previously disconnected workflows into one place."
       ]
     },
     {
@@ -202,8 +179,8 @@
       "end_date": "2026-01",
       "current": false,
       "highlights": [
-        "Developed and supported SSY Navigator, a maritime intelligence platform serving more than 1,200 internal and external users.",
-        "Delivered two mandated product rebrands under fixed compliance deadlines without service downtime.",
+        "Developed and supported a maritime intelligence platform used by staff and clients.",
+        "Delivered product rebrands to fixed deadlines without service downtime.",
         "Designed and deployed a highly available Azure-based PDF generation service, replacing a third-party dependency and reducing vendor lock-in and infrastructure cost.",
         "Built and maintained full-stack features across internal and client-facing maritime applications, working across frontend, backend, APIs, databases, and cloud infrastructure."
       ]
