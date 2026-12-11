@@ -69,6 +69,10 @@
       "category": "frontend"
     },
     {
+      "name": "Vite",
+      "category": "frontend"
+    },
+    {
       "name": "Node.js",
       "category": "backend"
     },
@@ -85,6 +89,54 @@
       "category": "backend"
     },
     {
+      "name": "Express",
+      "category": "backend"
+    },
+    {
+      "name": "Fastify",
+      "category": "backend"
+    },
+    {
+      "name": "Socket.IO",
+      "category": "backend"
+    },
+    {
+      "name": "Server-Sent Events",
+      "category": "backend"
+    },
+    {
+      "name": "OAuth 2.1 / JWT",
+      "category": "backend"
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "data"
+    },
+    {
+      "name": "SQL Server",
+      "category": "data"
+    },
+    {
+      "name": "Anthropic Claude",
+      "category": "ai"
+    },
+    {
+      "name": "LangGraph",
+      "category": "ai"
+    },
+    {
+      "name": "Chainlit",
+      "category": "ai"
+    },
+    {
+      "name": "Model Context Protocol (MCP)",
+      "category": "ai"
+    },
+    {
+      "name": "Azure Document Intelligence",
+      "category": "ai"
+    },
+    {
       "name": "Microsoft Azure",
       "category": "cloud"
     },
@@ -97,12 +149,24 @@
       "category": "infrastructure"
     },
     {
+      "name": "OpenTofu",
+      "category": "infrastructure as code"
+    },
+    {
       "name": "Terraform",
-      "category": "infrastructure"
+      "category": "infrastructure as code"
     },
     {
       "name": "Serverless Framework",
       "category": "infrastructure"
+    },
+    {
+      "name": "Jest",
+      "category": "testing"
+    },
+    {
+      "name": "pytest",
+      "category": "testing"
     }
   ],
   "employment": [
@@ -118,6 +182,9 @@
       "highlights": [
         "Own the architecture, engineering and delivery of SSY’s next-generation Offshore broking platform, replacing legacy systems and fragmented workflows used across four offices.",
         "Lead development of a single broker platform spanning vessel intelligence, fixtures, requirements, positions and live AIS data across a fleet dataset of approximately 20,000 vessels.",
+        "Build a service that uses AI to pull the details out of broker emails and store them as data.",
+        "Build an analytics assistant that answers questions about our maritime data in plain English, with read-only access to it.",
+        "Help shape the shared AI infrastructure behind the team's internal tools.",
         "Own the full technical stack, including frontend, backend services, APIs, database design, cloud infrastructure, CI/CD, production support and technical architecture.",
         "Set product roadmap and delivery priorities directly with brokers and senior stakeholders, translating commercial workflows into software that can be released and improved rapidly.",
         "Lead a distributed team of three developers, with responsibility for hiring, mentoring, code quality, delivery standards and performance management.",
@@ -177,6 +244,7 @@
     "Cloud Architecture",
     "Data Engineering",
     "Real-Time and AIS Data",
+    "Applied AI and LLM Integration",
     "Legacy System Modernisation",
     "Requirements and Workflow Analysis",
     "Team Leadership and Mentoring"
